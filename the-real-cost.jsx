@@ -541,8 +541,7 @@ const green = "#6cc895";
 const styles = {
   shell: {
     minHeight: "100vh",
-    background:
-      "linear-gradient(180deg, rgba(108,200,149,0.1) 0%, rgba(108,200,149,0.04) 150px, transparent 350px), #0a0b0d",
+    background: "#0a0b0d",
     display: "flex",
     justifyContent: "center",
     padding: "24px 16px 64px",
